@@ -20,9 +20,9 @@
 <meta name="twitter:description" content="Five films, two interactive examples and results for 18 AI models.">
 <meta name="twitter:image" content="https://fengxiang777.github.io/docscope-page/media/social.jpg">
 <meta name="twitter:image:alt" content="A star atlas and three planets on the cover of DocScope.">
-<link rel="stylesheet" href="style.css?v=e924d06887">
+<link rel="stylesheet" href="style.css?v=ad2becc922">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "name": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "url": "https://fengxiang777.github.io/docscope-page/", "sameAs": "https://neurips.cc/virtual/2026/poster/139349", "isPartOf": {"@type": "CreativeWork", "name": "Advances in Neural Information Processing Systems", "alternateName": "NeurIPS 2026, Track on Evaluations and Datasets"}, "author": [{"@type": "Person", "name": "Xiang Feng"}, {"@type": "Person", "name": "Jiawei Zhou"}, {"@type": "Person", "name": "Zhangfeng Huang"}, {"@type": "Person", "name": "Kewei Wang"}, {"@type": "Person", "name": "Shanshan Ye"}, {"@type": "Person", "name": "Jinxin Hu"}, {"@type": "Person", "name": "Zulong Chen"}, {"@type": "Person", "name": "Yong Luo"}, {"@type": "Person", "name": "Jing Zhang"}], "datePublished": "2026", "image": "https://fengxiang777.github.io/docscope-page/media/social.jpg", "inLanguage": "en", "isAccessibleForFree": true}</script>
-<script src="project.js?v=d91afd96d5" defer></script>
+<script src="project.js?v=fdc9905d75" defer></script>
 <meta name="citation_title" content="DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding">
 <meta name="citation_author" content="Xiang Feng">
 <meta name="citation_author" content="Jiawei Zhou">
@@ -64,10 +64,20 @@
 </section>
 <section class="fact demo" id="example">
 <div class="shell factgrid">
-<div>
+<div class="quiz-prompt">
 <div class="eyebrow" id="tryLabel">Try it · Figure 24</div>
-<h2 id="question">What sits on either side of part 9?</h2>
-<p id="task">Find the roller in the exploded diagram, then use the parts list to name its two neighbours.</p>
+<h2 id="question">What’s next to the roller?</h2>
+<p id="task">Find the roller’s number in the parts list. Then locate it in the diagram. Which numbers label the parts on either side?</p>
+</div>
+<div class="sheets">
+<div class="docpage"><div class="figlabel" id="partsLabel">Parts list · p. 40</div>
+<div class="marked"><div class="list-columns"><img src="media/parts.png" id="parts" width="808" height="249" alt="Parts list. ROLLER is number 9."><img src="media/parts.png" width="808" height="249" alt="" aria-hidden="true"></div>
+<svg viewBox="0 0 306 249" aria-hidden="true"><rect x="4" y="52" width="298" height="38" fill="#f9bd4422" stroke="#cf8320" stroke-width="3"/><rect class="rightmark" x="4" y="206" width="298" height="37" fill="#43cfb32b" stroke="#007767" stroke-width="3"/></svg></div></div>
+<div class="docpage"><div class="figlabel" id="drawingLabel">Exploded diagram · p. 39</div>
+<div class="marked"><img src="media/bearing.png" id="drawing" width="394" height="337" alt="The roller assembly in an exploded view, with numbered parts.">
+<svg viewBox="0 0 394 337" aria-hidden="true"><ellipse cx="264" cy="163" rx="42" ry="31" transform="rotate(49 264 163)" fill="#f9bd4422" stroke="#cf8320" stroke-width="3.3"/><g class="rightmark" stroke="#007767" stroke-width="3" fill="#43cfb32b"><circle cx="221" cy="196" r="19"/><circle cx="297" cy="135" r="19"/><rect x="260" y="222" width="36" height="27" rx="5"/><rect x="322" y="188" width="36" height="27" rx="5"/></g></svg></div></div>
+</div>
+<div class="quiz-reply">
 <div class="options">
 <button type="button" data-choice="0">8 + 10</button>
 <button type="button" data-choice="1">13 + 13</button>
@@ -75,14 +85,6 @@
 </div>
 <div class="answer" id="answer" aria-live="polite"></div>
 <button id="reset" hidden>Reset</button><button id="seeQuiz" hidden>Watch the 25s reveal ↗</button>
-</div>
-<div class="sheets">
-<div class="docpage"><div class="figlabel" id="drawingLabel">p. 39 · Exploded diagram</div>
-<div class="marked"><img src="media/bearing.png" id="drawing" width="394" height="337" alt="The roller assembly in an exploded view, with numbered parts.">
-<svg viewBox="0 0 394 337" aria-hidden="true"><ellipse cx="264" cy="163" rx="42" ry="31" transform="rotate(49 264 163)" fill="#f9bd4422" stroke="#cf8320" stroke-width="3.3"/><g class="rightmark" stroke="#007767" stroke-width="3" fill="#43cfb32b"><circle cx="221" cy="196" r="19"/><circle cx="297" cy="135" r="19"/><rect x="260" y="222" width="36" height="27" rx="5"/><rect x="322" y="188" width="36" height="27" rx="5"/></g></svg></div></div>
-<div class="docpage"><div class="figlabel" id="partsLabel">p. 40 · Parts list</div>
-<div class="marked"><img src="media/parts.png" id="parts" width="808" height="249" alt="A parts list linking numbers and part names.">
-<svg viewBox="0 0 808 249" aria-hidden="true"><rect x="4" y="52" width="745" height="38" fill="#f9bd4422" stroke="#cf8320" stroke-width="3"/><rect class="rightmark" x="4" y="206" width="745" height="37" fill="#43cfb32b" stroke="#007767" stroke-width="3"/></svg></div></div>
 </div>
 </div>
 </section>

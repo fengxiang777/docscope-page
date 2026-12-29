@@ -95,7 +95,10 @@ function showAnswer(){
  if(answer===null)return
  const strong=document.createElement('strong')
  strong.textContent=answer===1?t('答对了！','Exactly!'):t('再看一眼装配图。','Look at the diagram again.')
- box.append(strong,document.createTextNode(t('8 和 10 是零件表里 9 的上下两行。装配图中，9 号滚轮两侧的零件都标着 13。翻到下一页查到名称，都是轴承滚珠。','Parts 8 and 10 sit next to 9 in the list. In the diagram, both sides of roller 9 are marked 13. The next page gives their name, BEARING BALL.')))
+ const clue=answer===0
+   ?t('8 号和 10 号是零件表里 9 号的上下两行。','The rows above and below 9 list parts 8 and 10. ')
+   :answer===2?t('11 号和 12 号与滚轮之间还各隔着一组滚珠。','Look between the roller and parts 11 and 12. '):''
+ box.append(strong,document.createTextNode(clue+t('零件表里，滚轮是 9 号。装配图上，滚轮两侧都标着 13。再查零件表，13 号是轴承滚珠（BEARING BALL）。','The parts list identifies the roller as part 9. In the diagram, the parts directly beside it are both marked 13. The list calls part 13 BEARING BALL.')))
 }
 let level=2
 const stageButtons=Array.from(document.querySelectorAll('[data-stage]'))
@@ -171,11 +174,11 @@ function language(){
  ui('title',t('长文档理解中的可验证推理评测','Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding'))
  ui('paper',t('NeurIPS 论文 ↗','NeurIPS 2026 ↗'));ui('code',t('代码 ↗','Code ↗'));ui('dataset',t('数据集 ↗','Dataset ↗'))
  ui('tryLabel',t('试答一题   /   改编自终稿图 24','Try it   /   Adapted from Figure 24'))
- ui('question',t('9 号滚轮的两侧，分别是什么零件？','What sits on either side of part 9?'))
- ui('task',t('在装配图里找到滚轮，再到零件表里查找它两侧的零件。你会选哪两个编号？','Find the roller in the diagram, then look up its neighbours in the parts list. Which two numbers would you pick?'))
- ui('drawingLabel',t('第 39 页  ·  装配图','p. 39  ·  Exploded diagram'));ui('partsLabel',t('第 40 页  ·  零件表','p. 40  ·  Parts list'))
- el('drawing').alt=t('9 号滚轮在装配图中部，沿轴线看两侧的零件标号。','Part 9 is the roller near the centre. Follow its axis to the part labels on either side.')
- el('parts').alt=t('零件表中的 8 至 13 号零件及名称。','Rows 8 through 13 of the parts list, with names.')
+ ui('question',t('滚轮旁边是什么？','What’s next to the roller?'))
+ ui('task',t('先在零件表里查出滚轮（ROLLER）的编号，再到装配图里找到它。滚轮两侧紧挨着的零件各是几号？','Find the roller’s number in the parts list. Then locate it in the diagram. Which numbers label the parts on either side?'))
+ ui('partsLabel',t('零件表  ·  第 40 页','Parts list  ·  p. 40'));ui('drawingLabel',t('装配图  ·  第 39 页','Exploded diagram  ·  p. 39'))
+ el('parts').alt=t('零件表中，滚轮（ROLLER）的编号是 9。','The parts list gives ROLLER the number 9.')
+ el('drawing').alt=t('装配图中，沿轴线看 9 号滚轮两侧，两组滚珠的引线都指向 13 号。','In the exploded diagram, the groups of balls immediately beside roller 9 are both labelled 13.')
  ui('reset',t('重新作答','Try again'));ui('seeQuiz',t('看 25 秒拆解 ↗','Watch the 25s reveal ↗'));showAnswer()
  ui('table',t('终稿表 3   /   18 个通用模型','Table 3   /   18 general models'))
  el('heading').innerHTML=t('答对的题里，<br>有多少证据齐全？','How many correct answers had complete evidence?')
