@@ -184,3 +184,24 @@ footer{border-top:1px solid var(--border)}footer .end{max-width:none;min-width:2
 .bibActions{display:flex;align-items:center;gap:24px;flex-shrink:0}.bibFile{font-size:15px;color:var(--mint)}
 @media(max-width:620px){.bibActions{gap:12px;align-items:end;flex-direction:column-reverse}.bibFile{font-size:14px}.reference .midline{align-items:start}.reference .eyebrow{letter-spacing:.052em;line-height:1.5}.reference #copy{padding:8px 11px}}
 @media(max-width:355px){.reference .midline{align-items:start;flex-direction:column}.bibActions{flex-direction:row;align-items:center;gap:16px}}
+.screen.challenge video{aspect-ratio:4/5}
+#seeQuiz{margin:10px 0 0 23px;font-weight:630;color:#00685f;border-bottom:1px solid #66918d;font-size:14px}
+#seeQuiz:hover{color:var(--ink);border-color:var(--ink)}
+@media(min-width:921px) and (max-width:1160px),(min-width:636px) and (max-width:763px){
+ .filmnav{gap:12px}.filmnav .buttons{display:grid;grid-template-columns:repeat(5,auto);gap:clamp(13px,2.1vw,25px)}
+ .buttons button{font-size:14px}.buttons .length{display:block;font-size:12px;margin:0;line-height:1.37}
+}
+@media(max-width:635px){
+ .screen.challenge{aspect-ratio:4/5;max-height:70svh}
+ .filmnav{gap:10px}
+ .filmnav .buttons{display:grid;grid-template-columns:repeat(5,auto);gap:5px;flex:1;justify-content:space-between}
+ .filmnav .buttons button{display:flex;align-items:center;flex-direction:column;gap:2px;line-height:1.36;padding:4px 0 6px;text-align:center}
+ .buttons .length{float:none;margin:0;line-height:1.35;font-size:12px}
+ .filmnav .share,.filmnav .share:has(#cc:not([hidden])){gap:4px 10px;justify-content:end;align-content:center}
+ .filmnav .share a{min-height:21px;font-size:12px}.share svg{height:12px;margin-right:5px}
+ .share #cc{min-height:26px;padding:3px}
+}
+@media(max-width:374px){
+ .filmnav{gap:9px}.filmnav .share:has(#cc:not([hidden])){gap:5px 6px}
+ .filmnav .buttons{gap:3px}.filmnav .buttons button{font-size:12.5px}.buttons .length{font-size:11px}.share svg{display:none}
+}

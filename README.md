@@ -10,12 +10,13 @@ Xiang Feng, Jiawei Zhou, Zhangfeng Huang, Kewei Wang, Shanshan Ye, Jinxin Hu, Zu
 
 [NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139349) · [BibTeX](DocScope.bib) · [Code and evaluation](https://github.com/MiliLab/DocScope) · [Dataset](https://huggingface.co/datasets/MiliLab/DocScope)
 
-Choose an edition below. Each one has a separate Mandarin narration and fully localised graphics.
+Choose an edition below. Each one has a separate Mandarin narration and localised graphics.
 
 | Film | Watch in English | 普通话版 |
 | --- | --- | --- |
 | Short film · 1:16 | [Follow the evidence](https://fengxiang777.github.io/docscope-page/?lang=en) | [答对了，证据呢？](https://fengxiang777.github.io/docscope-page/?lang=zh) |
 | Vertical teaser · 0:30 | [The missing source](https://fengxiang777.github.io/docscope-page/?lang=en&cut=30) | [少了一处引用](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=30) |
+| Mobile challenge · 0:25 | [What sits beside part 9?](https://fengxiang777.github.io/docscope-page/?lang=en&cut=25) | [看图挑战](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=25) |
 | Case studies · 2:00 | [An open-book test](https://fengxiang777.github.io/docscope-page/?lang=en&cut=120) | [给 AI 做一道开卷题](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=120) |
 | Research film · 3:00 | [Inside the benchmark](https://fengxiang777.github.io/docscope-page/?lang=en&cut=180) | [读懂实验结果](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=180) |
 
