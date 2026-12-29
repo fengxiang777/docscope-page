@@ -14,11 +14,10 @@ Choose an edition below. Each one has a separate Mandarin narration and localise
 
 | Film | Watch in English | 普通话版 |
 | --- | --- | --- |
-| Short film · 1:16 | [Follow the evidence](https://fengxiang777.github.io/docscope-page/?lang=en) | [答对了，证据呢？](https://fengxiang777.github.io/docscope-page/?lang=zh) |
-| Vertical teaser · 0:30 | [The missing source](https://fengxiang777.github.io/docscope-page/?lang=en&cut=30) | [少了一处引用](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=30) |
-| Mobile challenge · 0:25 | [What sits beside part 9?](https://fengxiang777.github.io/docscope-page/?lang=en&cut=25) | [看图挑战](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=25) |
-| Case studies · 2:00 | [An open-book test](https://fengxiang777.github.io/docscope-page/?lang=en&cut=120) | [给 AI 做一道开卷题](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=120) |
-| Research film · 3:00 | [Inside the benchmark](https://fengxiang777.github.io/docscope-page/?lang=en&cut=180) | [读懂实验结果](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=180) |
+| Film · 1:16 | [Follow the evidence](https://fengxiang777.github.io/docscope-page/?lang=en) | [答对了，证据呢？](https://fengxiang777.github.io/docscope-page/?lang=zh) |
+| Study · 2:32 | [Inside the scores and experiments](https://fengxiang777.github.io/docscope-page/?lang=en&cut=152) | [看懂指标和实验](https://fengxiang777.github.io/docscope-page/?lang=zh&cut=152) |
+
+The Study picks up after the Film. Jump to [how scoring works](https://fengxiang777.github.io/docscope-page/?lang=en&cut=152&t=15#film), [the main table](https://fengxiang777.github.io/docscope-page/?lang=en&cut=152&t=44#film) or [the evidence access study](https://fengxiang777.github.io/docscope-page/?lang=en&cut=152&t=107#film).
 
 [Try a question](https://fengxiang777.github.io/docscope-page/#example) · [Compare models](https://fengxiang777.github.io/docscope-page/#results) · [Explore the evidence experiment](https://fengxiang777.github.io/docscope-page/#experiment)
 

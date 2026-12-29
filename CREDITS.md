@@ -6,13 +6,11 @@ The model comparison on this site follows Table 3 in the NeurIPS 2026 final manu
 
 The fictional journey adapts Figure 1. Removing a source is an illustration. The car question draws on Figure 8. WT-11 is the manual page and WT-T/WARN-01 is the wiring diagram. The three ground points at the bottom are M57, M61 and M79.
 
-The interactive puzzle adapts Figure 24. Use the parts list (source PDF p. 40, printed p. 38) to find the roller’s item number. Use the exploded diagram (PDF p. 39, printed p. 37) to find its neighbours, then look up their name in the list. The original question supplies the roller’s number and asks for the neighbouring components’ names. The 25-second film also starts with the number. The webpage asks for a pair of numbers and explains the last lookup in the answer.
+The interactive puzzle adapts Figure 24. Use the parts list (source PDF p. 40, printed p. 38) to find the roller’s item number. Use the exploded diagram (PDF p. 39, printed p. 37) to find its neighbours, then look up their name in the list. The original question supplies the roller’s number and asks for the neighbouring components’ names. The webpage asks for a pair of numbers and explains the last lookup in the answer.
 
-The research film draws on Tables 2 and 3 and Figures 6 and 7. The gains shown for each of the four models are differences in answer accuracy between successive evidence conditions, in percentage points. The manual error review covers a sample of 100 wrong answers with complete evidence.
+The research film draws on Tables 2 and 3, Section 2.4, Appendix D.2 and Figures 4 through 7. The ticket prices are a teaching example. In this one-question illustration the page score has precision and recall of 1, the single correct box covers one of two facts, and the cited text states one of the two prices. The two models in the category comparison are selected examples. Figure 5 reproduces the fitted curves and pointwise 95% confidence intervals with the original tick spacing. These are associations after adjusting for document length. The gains shown for each of the four models are differences in answer accuracy between successive evidence conditions, in percentage points. The manual error review covers a sample of 100 wrong answers with complete evidence.
 
-The financial example adapts Figure 23. The 2016 column on PDF p. 40 (printed p. 39) shows 63.80% for the efficiency ratio and 63.92% for the adjusted non-GAAP ratio directly below it. The typeset close-up simplifies the source for small screens. The second location in the annotation demonstration illustrates how an alternative source could be accepted. It is a hypothetical example.
-
-The roller animation is a schematic interpretation of the part labels in Figure 24. The colours and number of visible balls illustrate which part is repeated on both sides. They are not manufacturing specifications.
+The financial example adapts Figure 23. The 2016 column on PDF p. 40 (printed p. 39) shows 63.80% for the efficiency ratio and 63.92% for the adjusted non-GAAP ratio directly below it. The typeset close-up simplifies the source for small screens.
 
 ## Film and design
 

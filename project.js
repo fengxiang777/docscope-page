@@ -1,11 +1,37 @@
 'use strict'
-const data={"cuts":[{"seconds":76,"zh":"主片","en":"Film","chapters":[[0,"3.1 光年怎么算的？","Where did 3.1 come from?"],[19,"拿掉一处引用","Remove a citation"],[31,"一起数接地点","Count the ground points"],[49,"18 个模型的成绩","Testing 18 models"]]},{"seconds":30,"zh":"竖屏","en":"Teaser","chapters":[[0,"星际航程","The flight"],[5,"两段距离","Two sources"],[11,"少一处引用","A missing citation"],[17,"证据给全了吗？","The evidence test"]]},{"seconds":120,"zh":"案例","en":"Cases","chapters":[[0,"数一数接地点","Count ground points"],[41,"9 号滚轮的两侧","Beside roller 9"],[60,"排名为什么变了？","Why rankings change"],[79,"财报里相邻的两行","One row apart"]]},{"seconds":180,"zh":"研究","en":"Study","chapters":[[0,"相差一行的数字","The wrong row"],[35,"怎么标注证据？","Marking evidence"],[70,"18 个模型的成绩","18 models compared"],[127,"逐步给提示","Three levels of help"]]},{"seconds":25,"zh":"挑战","en":"Quiz","chapters":[[0,"9 号的两边","Find part 9"],[3,"你选哪一组？","Take a guess"],[8,"模型的选择","The model’s pick"],[15,"三维拆解","See it in 3D"]]}],"models":[{"model":"Gemini 3.1 Pro","accuracy":79.6,"complete":16.9,"page":91.3,"region":44.8,"fact":69.0},{"model":"Gemini 3.1 Flash Lite","accuracy":68.6,"complete":21.5,"page":87.3,"region":44.8,"fact":71.1},{"model":"Claude Opus 4.7","accuracy":76.8,"complete":26.4,"page":89.9,"region":63.9,"fact":77.8},{"model":"Claude Sonnet 4.6","accuracy":71.2,"complete":27.5,"page":88.1,"region":67.6,"fact":72.2},{"model":"GPT-5.4","accuracy":63.1,"complete":38.3,"page":83.8,"region":77.4,"fact":60.1},{"model":"Qwen3.6 Plus","accuracy":66.9,"complete":15.1,"page":82.3,"region":54.5,"fact":67.1},{"model":"Intern-S1-Pro","accuracy":35.0,"complete":1.7,"page":14.9,"region":28.1,"fact":39.6},{"model":"Qwen3.5-397B-A17B","accuracy":64.3,"complete":10.2,"page":77.7,"region":47.5,"fact":59.2},{"model":"Qwen3.5-122B-A10B","accuracy":63.8,"complete":2.8,"page":55.0,"region":45.1,"fact":53.2},{"model":"Qwen3.5-27B","accuracy":66.8,"complete":10.9,"page":85.1,"region":49.8,"fact":61.8},{"model":"Qwen3-VL-235B-A22B","accuracy":52.0,"complete":11.0,"page":74.2,"region":45.1,"fact":59.2},{"model":"Qwen3-VL-32B","accuracy":52.5,"complete":6.2,"page":70.3,"region":39.2,"fact":49.1},{"model":"Qwen3-VL-30B-A3B","accuracy":33.9,"complete":6.6,"page":51.2,"region":41.2,"fact":28.6},{"model":"Qwen3-VL-8B","accuracy":34.3,"complete":0.5,"page":39.1,"region":35.5,"fact":52.5},{"model":"Gemma-4-31B","accuracy":59.8,"complete":10.6,"page":81.5,"region":39.0,"fact":73.9},{"model":"Gemma-4-26B-A4B","accuracy":34.2,"complete":0.0,"page":60.5,"region":2.9,"fact":53.7},{"model":"Ministral3-14B","accuracy":41.0,"complete":2.9,"page":65.3,"region":26.2,"fact":41.1},{"model":"Ministral3-8B","accuracy":36.1,"complete":2.4,"page":59.8,"region":26.0,"fact":45.0}],"experiment":{"gains":[["Claude Sonnet 4.6",4.4,3.1,14.0],["GPT-5.4",2.5,0.6,20.1],["Qwen3-VL-235B-A22B",11.5,2.8,22.9],["Ministral3-8B",9.6,0.6,32.0]],"includesZero":[[1,1],[1,2],[3,2]],"answers":["63.0%","63.80","63.80%","63.92%"]},"captions":{"76":[[0.21,4.63,"How far is it from planet A to C,\nif we stop at B?"],[4.81,7.96,"An AI says, “3.1 light-years.”"],[8.05,9.13,"That’s right."],[9.19,11.63,"But where did that number come from?"],[11.92,15.99,"A table on page two gives us\nthe first light-year."],[16.42,19.5,"On page five, a chart adds another 2.1."],[19.61,22.1,"Now take away that second citation."],[22.24,24.58,"The answer is still right."],[24.65,28.3,"But you can only verify\nthe first leg of the trip."],[28.44,31.14,"That’s the gap DocScope measures."],[31.34,34.56,"Try a real question from a car manual."],[34.73,38.81,"How many ground points are at\nthe bottom of this wiring diagram?"],[39.04,40.6,"Find the page."],[40.72,42.61,"Zoom in on the symbols."],[42.94,45.42,"One. Two. Three."],[45.46,48.19,"Now you can check the answer yourself."],[48.69,52.51,"DocScope spans 1,123 questions"],[52.54,55.64,"across 273 documents."],[55.96,58.04,"For each of 18 models,"],[58.09,62.0,"we looked at the answerable\ntest questions it got right."],[62.16,65.17,"The highest share\nwith a complete evidence chain?"],[65.29,68.75,"Just 38.3 percent."],[68.95,71.42,"A correct answer is a start."],[71.53,73.95,"Ask for the evidence."]],"30":[[0.05,2.62,"An AI gives the right answer."],[2.69,5.46,"But what if one citation is missing?"],[5.69,8.03,"One light-year on page two."],[8.08,10.6,"Two point one on page five."],[10.75,14.16,"Without that chart,\ncan you check the total?"],[14.44,17.42,"DocScope tested eighteen models."],[17.51,21.24,"Even on answerable questions\nthey got right,"],[21.39,24.03,"the best rate for complete\nevidence chains"],[24.06,26.9,"was just 38.3 percent."],[27.01,29.06,"Ask for the evidence."]],"120":[[0.095,3.315,"Try a real question from a car manual."],[3.485,7.565,"How many ground points are at\nthe bottom of this wiring diagram?"],[7.795,9.355,"Find the page."],[9.475,11.365,"Zoom in on the symbols."],[11.695,14.175,"One. Two. Three."],[14.215,16.945,"Now you can check the answer yourself."],[17.445,21.265,"DocScope spans 1,123 questions"],[21.295,24.395,"across 273 documents."],[24.92,27.92,"Now imagine I just wrote down “three”"],[27.97,29.28,"and closed the book."],[30.16,31.68,"How would you check my work?"],[32.05,34.61,"You’d need the page, the diagram,"],[34.76,37.4,"and each symbol I counted."],[37.71,40.61,"We check all three, and the answer."],[41.32,44.62,"Here’s a trickier one. Find roller 9."],[44.78,47.14,"What’s on either side of it?"],[47.72,51.77,"Check the list and you might say 8 and 10."],[52.25,54.42,"Now look at the drawing."],[54.68,56.96,"Both sides say 13."],[57.2,59.5,"Those are bearing balls."],[60.12,62.55,"We tested 18 models."],[62.78,65.86,"One got nearly 80% right."],[66.1,68.84,"Now take the answerable questions"],[68.87,70.95,"each model got right."],[71.22,74.06,"Who gave complete evidence most often?"],[74.32,75.91,"A different model,"],[75.94,78.86,"at just 38.3%."],[79.48,81.55,"Two numbers, one row apart."],[82.59,85.1,"We asked for the adjusted ratio."],[85.91,88.73,"We even pointed the model\nto the right region."],[89.79,91.66,"It still read the row above."],[93.06,96.29,"One line down, there’s\nthe number we wanted."],[97.51,100.69,"So we went one step\nfurther with four models."],[101.66,105.44,"We gave them the facts\ninside the boxes, in words."],[106.47,108.54,"Accuracy jumped"],[108.84,112.13,"by 14 to 32 percentage points."],[113.12,115.67,"A correct answer is a start."],[115.72,118.58,"Ask for the evidence."]],"180":[[0.42,2.73,"Two numbers, one row apart."],[3.22,6.03,"Which one would you take\nfrom this annual report?"],[7.81,10.19,"We asked for the adjusted figure."],[11.9,14.14,"Even with the right area marked,"],[15.23,17.95,"the model still gave\nus the number above it."],[19.2,21.88,"That’s one question in DocScope."],[21.92,24.13,"We collected over a thousand,"],[24.16,26.65,"across 273 documents."],[27.03,30.59,"More than half need\nevidence from several pages."],[30.91,34.43,"For 78, the document has no answer."],[35.51,38.71,"People marked the facts\nneeded for each answer"],[38.82,42.22,"and the exact places on\nthe page that support them."],[43.22,46.99,"If another part of the document\nsupports the same fact,"],[47.04,48.78,"we can count that too,"],[48.84,52.0,"once that alternative has been verified."],[54.26,57.61,"To count as complete, every required fact"],[57.65,60.91,"needs a citation with\nthe right page and region."],[61.63,65.3,"Leave out just one link\nand the answer can still be right."],[65.36,69.43,"But a reader can no\nlonger verify every step."],[70.12,72.55,"We tested 18 models."],[72.78,75.86,"One got nearly 80% right."],[76.1,78.84,"Now take the answerable questions"],[78.87,80.95,"each model got right."],[81.22,84.06,"Who gave complete evidence most often?"],[84.32,85.91,"A different model,"],[85.94,88.86,"at just 38.3%."],[89.23,92.36,"We scored regions and facts\non correctly cited pages."],[93.35,96.78,"One model led at finding the right pages."],[97.69,101.31,"Another was best at\nmarking the right regions."],[102.14,104.83,"A third covered the most facts."],[104.98,106.95,"Three different leaders."],[108.27,111.25,"Look at the two parts beside roller 9."],[111.85,115.55,"The model chose 8 and 10,\nits neighbours in the list."],[116.11,118.6,"But the question was about the drawing."],[119.1,122.05,"On the drawing, both sides are 13."],[122.67,125.78,"Even the right boxes\ndidn’t fix this mistake."],[127.45,130.17,"We tried three levels\nof help on four models."],[131.01,134.17,"First, show only the pages with evidence."],[135.16,137.77,"Then, mark the exact regions."],[139.02,141.85,"Finally, provide the facts in words."],[142.71,145.37,"Every model gained\nthe most in that last step."],[146.01,148.19,"The largest gain was 32 points."],[149.08,151.98,"What if all the evidence is there,"],[152.05,154.44,"but the answer is wrong?"],[155.02,157.96,"We reviewed 100 cases like that."],[158.86,162.01,"In 56, the mistake came in reasoning"],[162.05,165.24,"or in putting the pieces together."]],"25":[[0.11,3.03,"Look at the two parts beside roller 9."],[7.96,9.72,"The model chose 8 and 10,"],[9.78,11.68,"its neighbours in the list."],[12.03,14.38,"But the question was about the drawing."],[14.74,17.54,"On the drawing, both sides are 13."],[17.68,19.93,"Those are bearing balls."],[21.27,23.91,"Ask for the evidence."]]},"quizZh":[[0.37,2.63,"9 号零件的两边是什么？"],[7.98,9.64,"模型看了零件表"],[9.68,11.67,"选了前后的 8 号和 10 号"],[12.05,14.37,"可题目问的是图里的位置"],[14.78,17.56,"在图上，两边都是 13 号"],[20.78,23.8,"再问一句，证据在哪儿？"]],"revisions":{"DocScope-76s-CN":"883f7a095ce6","DocScope-76s-EN":"49c52f542cd6","DocScope-30s-CN":"b6574b88b941","DocScope-30s-EN":"d1939f247d09","DocScope-120s-CN":"eb1bc0dbcf96","DocScope-120s-EN":"3ebee16b0cc7","DocScope-180s-CN":"d17e47ae6d15","DocScope-180s-EN":"b1676c8e0038","DocScope-25s-CN":"0f932d7fa8bb","DocScope-25s-EN":"55583674d3a1"}}
+const data={"cuts":[{"seconds":76,"zh":"主片","en":"Film","chapters":[[0,"3.1 光年怎么算的？","Where did 3.1 come from?"],[19,"拿掉一处引用","Remove a citation"],[31,"一起数接地点","Count the ground points"],[49,"18 个模型的成绩","Testing 18 models"]]},{"seconds":152,"zh":"研究","en":"Study","chapters":[[0,"数据集概览","Inside the dataset"],[15,"用两张票看懂指标","How scoring works"],[44,"主表里的三个第一名","Reading the main table"],[68,"换个题型，排名反转","When rankings flip"],[87,"证据分散，题更难吗？","Scattered evidence"],[107,"哪一步提示最有用？","Which hint helps most?"],[129,"证据齐全，为什么还错？","Why answers go wrong"],[146,"代码与数据集","Code and data"]]}],"models":[{"model":"Gemini 3.1 Pro","accuracy":79.6,"complete":16.9,"page":91.3,"region":44.8,"fact":69.0},{"model":"Gemini 3.1 Flash Lite","accuracy":68.6,"complete":21.5,"page":87.3,"region":44.8,"fact":71.1},{"model":"Claude Opus 4.7","accuracy":76.8,"complete":26.4,"page":89.9,"region":63.9,"fact":77.8},{"model":"Claude Sonnet 4.6","accuracy":71.2,"complete":27.5,"page":88.1,"region":67.6,"fact":72.2},{"model":"GPT-5.4","accuracy":63.1,"complete":38.3,"page":83.8,"region":77.4,"fact":60.1},{"model":"Qwen3.6 Plus","accuracy":66.9,"complete":15.1,"page":82.3,"region":54.5,"fact":67.1},{"model":"Intern-S1-Pro","accuracy":35.0,"complete":1.7,"page":14.9,"region":28.1,"fact":39.6},{"model":"Qwen3.5-397B-A17B","accuracy":64.3,"complete":10.2,"page":77.7,"region":47.5,"fact":59.2},{"model":"Qwen3.5-122B-A10B","accuracy":63.8,"complete":2.8,"page":55.0,"region":45.1,"fact":53.2},{"model":"Qwen3.5-27B","accuracy":66.8,"complete":10.9,"page":85.1,"region":49.8,"fact":61.8},{"model":"Qwen3-VL-235B-A22B","accuracy":52.0,"complete":11.0,"page":74.2,"region":45.1,"fact":59.2},{"model":"Qwen3-VL-32B","accuracy":52.5,"complete":6.2,"page":70.3,"region":39.2,"fact":49.1},{"model":"Qwen3-VL-30B-A3B","accuracy":33.9,"complete":6.6,"page":51.2,"region":41.2,"fact":28.6},{"model":"Qwen3-VL-8B","accuracy":34.3,"complete":0.5,"page":39.1,"region":35.5,"fact":52.5},{"model":"Gemma-4-31B","accuracy":59.8,"complete":10.6,"page":81.5,"region":39.0,"fact":73.9},{"model":"Gemma-4-26B-A4B","accuracy":34.2,"complete":0.0,"page":60.5,"region":2.9,"fact":53.7},{"model":"Ministral3-14B","accuracy":41.0,"complete":2.9,"page":65.3,"region":26.2,"fact":41.1},{"model":"Ministral3-8B","accuracy":36.1,"complete":2.4,"page":59.8,"region":26.0,"fact":45.0}],"experiment":{"gains":[["Claude Sonnet 4.6",4.4,3.1,14.0],["GPT-5.4",2.5,0.6,20.1],["Qwen3-VL-235B-A22B",11.5,2.8,22.9],["Ministral3-8B",9.6,0.6,32.0]],"includesZero":[[1,1],[1,2],[3,2]],"answers":["63.0%","63.80","63.80%","63.92%"]},"captions":{"76":[[0.21,4.63,"How far is it from planet A to C,\nif we stop at B?"],[4.81,7.96,"An AI says, “3.1 light-years.”"],[8.05,9.13,"That’s right."],[9.19,11.63,"But where did that number come from?"],[11.92,15.99,"A table on page two gives us\nthe first light-year."],[16.42,19.5,"On page five, a chart adds another 2.1."],[19.61,22.1,"Now take away that second citation."],[22.24,24.58,"The answer is still right."],[24.65,28.3,"But you can only verify\nthe first leg of the trip."],[28.44,31.14,"That’s the gap DocScope measures."],[31.34,34.56,"Try a real question from a car manual."],[34.73,38.81,"How many ground points are at\nthe bottom of this wiring diagram?"],[39.04,40.6,"Find the page."],[40.72,42.61,"Zoom in on the symbols."],[42.94,45.42,"One. Two. Three."],[45.46,48.19,"Now you can check the answer yourself."],[48.69,52.51,"DocScope spans 1,123 questions"],[52.54,55.64,"across 273 documents."],[55.96,58.04,"For each of 18 models,"],[58.09,62.0,"we looked at the answerable\ntest questions it got right."],[62.16,65.17,"The highest share\nwith a complete evidence chain?"],[65.29,68.75,"Just 38.3 percent."],[68.95,71.42,"A correct answer is a start."],[71.53,73.95,"Ask for the evidence."]],"152":[[0.14,4.16,"The average document in this\nstudy runs just over 50 pages."],[4.54,8.78,"For over half the questions,\nyou need evidence from several pages."],[9.09,13.19,"And for 78, the answer isn’t\nin the document at all."],[15.1,19.15,"Imagine buying tickets\nfor one adult and one child."],[19.49,23.13,"The two prices are on the same page."],[23.41,27.42,"Cite just that page,\nand you get a perfect page score."],[27.71,31.8,"Now suppose you draw a box\naround the adult price alone."],[32.15,36.69,"The box is accurate,\nbut it misses the other price."],[37.12,40.61,"And if you only mention the adult price,"],[40.76,43.13,"you’ve covered half the facts."],[44.54,46.36,"Which model would you pick?"],[47.45,50.76,"For the most correct\nanswers, this one wins."],[51.08,54.32,"It gets nearly four out of five right."],[54.71,58.14,"It also leads at finding the right pages."],[58.4,62.28,"Ask it to mark the exact spot,\nand the lead changes hands."],[62.61,64.98,"And a third model finds the largest share"],[65.02,67.67,"of the facts you need."],[68.15,71.12,"Now change the question."],[71.22,76.13,"On numerical questions, look at\nthe gap between these two models."],[76.38,81.17,"But what if the document\ndoesn’t contain the answer?"],[87.12,90.64,"Does it matter where the clues are?"],[90.89,95.21,"We accounted for differences\nin document length."],[95.42,99.95,"Accuracy stayed fairly steady\nfor the first few pages of evidence."],[100.21,102.52,"But when the evidence spanned many pages,"],[102.55,104.47,"or was spread far apart,"],[104.5,106.86,"accuracy tended to drop."],[107.45,110.17,"We tried three levels\nof help on four models."],[111.01,114.17,"First, show only the pages with evidence."],[115.16,117.77,"Then, mark the exact regions."],[119.02,121.85,"Finally, provide the facts in words."],[122.71,125.37,"Every model gained\nthe most in that last step."],[126.01,128.19,"The largest gain was 32 points."],[129.08,131.98,"What if all the evidence is there,"],[132.05,134.44,"but the answer is wrong?"],[135.02,137.96,"We reviewed 100 cases like that."],[138.86,142.01,"In 56, the mistake came in reasoning"],[142.05,145.24,"or in putting the pieces together."]]},"study":152,"anchors":{"metrics":15,"table":44,"experiment":107,"audit":129,"end":146},"revisions":{"DocScope-76s-CN":"883f7a095ce6","DocScope-76s-EN":"49c52f542cd6","DocScope-152s-CN":"0ad3b08aee7f","DocScope-152s-EN":"46fbc0679291"}}
 const el=id=>document.getElementById(id)
 const ui=(id,text)=>{el(id).textContent=text}
 const u=new URL(location.href)
 let cn=u.searchParams.has('lang')?u.searchParams.get('lang')==='zh':navigator.language.startsWith('zh')
-let cut=Number(u.searchParams.get('cut'))
-if(!data.cuts.some(v=>v.seconds===cut))cut=76
+// Keep previously shared chapter links useful without loading retired movies.
+function resolveEdition(raw,time){
+ const at=Number.isFinite(time)&&time>0 ? time : 0
+ const study=data.study, pos=data.anchors
+ if(raw===25)return [76,0,'example']
+ if(raw===30)return [76,0,'']
+ if(raw===120){
+   if(at>=113)return [76,69,'']
+   if(at>=97)return [study,pos.experiment,'']
+   if(at>=79)return [76,0,'experiment']
+   if(at>=60)return [study,pos.table,'']
+   if(at>=41)return [76,0,'example']
+   return [76,31,'']
+ }
+ if(raw===180){
+   if(at>=166)return [study,pos.end,'']
+   if(at>=127)return [study,pos.experiment+(at-127),'']
+   if(at>=108)return [76,0,'example']
+   if(at>=70)return [study,pos.table,'']
+   if(at>=35)return [study,pos.metrics,'']
+   return [study,0,'']
+ }
+ const film=data.cuts.find(v=>v.seconds===raw)
+ const length=film?film.seconds:76
+ return [length,at<length?at:0,'']
+}
+const rawEdition=Number(u.searchParams.get('cut'))
+let [cut,startAt,section]=resolveEdition(rawEdition,Number(u.searchParams.get('t')))
 const video=el('movie'), splash=el('splash'), menu=el('models')
 const choices=Array.from(document.querySelectorAll('[data-choice]'))
 const options=el('versions')
@@ -15,7 +41,7 @@ let points=[], rows=[], nextTime=0, answer=null, copyTimeout=0, activeTrack=null
 let wantCC=true,systemFullscreen=false,previousCue=''
 const band=el('captionBar'),cc=el('cc')
 const tracks=new Map()
-const supportsCaptions=()=>(!cn||cut===25)&&'VTTCue' in window
+const supportsCaptions=()=>!cn&&'VTTCue' in window
 function renderCaption(){
  const line=activeTrack?.activeCues?.length ? activeTrack.activeCues[0].text.replace(/\s+/g,' '):''
  if(previousCue!==line){band.firstElementChild.textContent=line;previousCue=line}
@@ -94,7 +120,7 @@ function buildTable(){
 function showAnswer(){
  choices.forEach((btn,i)=>btn.setAttribute('aria-pressed',i===answer?'true':'false'))
  document.querySelector('.sheets').classList.toggle('reveal',answer!==null)
- el('reset').hidden=el('seeQuiz').hidden=answer===null
+ el('reset').hidden=answer===null
  const box=el('answer')
  box.replaceChildren()
  if(answer===null)return
@@ -165,12 +191,13 @@ function experiment(){
    line.querySelector('i').style.width=v/32*100+'%'
  })
  ui('gainLegend',level===3?t('四个模型在这一步的准确率增幅都最大。','All four models gained the most at this step.'):t('† 按文档进行配对自助法重采样，95% 置信区间包含 0。','† The paired 95% confidence interval includes zero, using a document-level bootstrap.'))
- ui('watchStudy',t('跳到研究片的实验段落   2:07  ↗','Watch the experiment   2:07  ↗'))
+ ui('watchStudy',t('看研究片里的提示实验','Watch the experiment')+'   '+stamp(data.anchors.experiment)+'  ↗')
 }
 el('watchStudy').onclick=()=>{
- if(cut!==180){cut=180;loadFilm()}
- updateUrl(127,true)
- play(127)
+ const start=data.anchors.experiment
+ if(cut!==data.study){cut=data.study;loadFilm()}
+ updateUrl(start,true)
+ play(start)
  el('screen').scrollIntoView({block:'center'})
  video.focus({preventScroll:true})
 }
@@ -189,13 +216,13 @@ function language(){
  choices.forEach((btn,i)=>btn.textContent=[[8,10],[13,13],[12,11]][i].join(t(' 和 ',' and ')))
  el('parts').alt=t('零件表中，滚轮（ROLLER）的编号是 9。','The parts list gives ROLLER the number 9.')
  el('drawing').alt=t('装配图中，沿轴线看 9 号滚轮两侧，两组滚珠的引线都指向 13 号。','In the exploded diagram, the groups of balls immediately beside roller 9 are both labelled 13.')
- ui('reset',t('重新作答','Try again'));ui('seeQuiz',t('看 25 秒拆解 ↗','Watch the 25s reveal ↗'));showAnswer()
+ ui('reset',t('重新作答','Try again'));showAnswer()
  ui('table',t('终稿表 3   /   18 个通用模型','Table 3   /   18 general models'))
  el('heading').innerHTML=t('答对的题里，<br>有多少证据齐全？','How many correct answers had complete evidence?')
  ui('explain',t('DocScope 收录了 273 份文档中的 1,123 道题。要让人能核实答案，每条关键事实都要有对应的引用，同时指对页码、圈准区域。经核实的替代出处也算。18 个通用模型中，Gemini 3.1 Pro 答题准确率最高，GPT-5.4 在答对时给出完整证据的比例最高。','DocScope covers 1,123 questions from 273 documents. Each required fact needs a citation that gets both the page and the region right. Verified alternative sources count too. Among 18 general models, Gemini 3.1 Pro led on answer accuracy. GPT-5.4 most often supplied complete evidence when it was right.'))
  ui('compare',t('切换模型','Choose a model'));ui('accName',t('答题准确率','Answer accuracy'))
  ui('compName',t('答对时的证据链完整率','Complete evidence given a correct answer'))
- ui('note',t('上方统计全部 729 道测试题。下方只统计该模型答对的可回答测试题。','The top bar uses all 729 test questions. The bottom bar uses only answerable test questions the selected model got right.'))
+ ui('note',t('上方统计全部测试题，包含文档中没有答案的题。下方只统计该模型答对的可回答测试题。','The top bar includes all test questions, even those with no answer in the document. The bottom bar uses only answerable test questions the selected model got right.'))
  ui('showTable',t('查看全部 18 个模型的成绩','Explore scores for all 18 models'))
  ui('denominators',t('点选模型名称可更新上方对比图。每列最高分已加粗。表 3 另列 5 个专用系统，只报告其答题准确率。页面、区域和事实指标用于可回答题。区域精确率统计有效页面上的预测框，区域召回率和事实覆盖率只统计至少有一页支持证据被引用的事实。各模型的有效样本量见终稿表 19。','Choose a model name to update the bars. Bold marks the highest value in each column. Table 3 also lists five specialised systems with accuracy only. Page, region and fact metrics cover answerable questions. Region precision counts boxes on correctly cited pages. Region recall and fact coverage consider facts with at least one valid supporting page cited. See Table 19 of the final paper for the counts.'))
  ui('citeTitle',t('引用论文','Cite the paper'))
@@ -212,8 +239,6 @@ function loadFilm(resume=false){
  const info=data.cuts.find(v=>v.seconds===cut)
  const base='media/DocScope-'+cut+'s-'+t('CN','EN')
  const screen=el('screen')
- screen.classList.toggle('vertical',cut===30||cut===25)
- screen.classList.toggle('challenge',cut===25)
  screen.style.setProperty('--poster','url("'+base+'.jpg")')
  video.poster=base+'.jpg'
  video.controls=false
@@ -230,6 +255,7 @@ function loadFilm(resume=false){
  if(previous)play()
  el('download').href=movieUrl;el('sub').href=base+'.vtt'
  options.setAttribute('aria-label',t('选择影片','Choose a film'));options.setAttribute('role','group')
+ video.preload=nextTime>0?'metadata':'none'
  const startText=nextTime>0?' '+stamp(Math.floor(nextTime)):''
  ui('action',t('播放','Play')+startText);splash.setAttribute('aria-label',t('播放影片','Play film')+startText)
  options.replaceChildren()
@@ -246,7 +272,7 @@ function loadFilm(resume=false){
  el('download').innerHTML='<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 1v12m-5-5 5 5 5-5M2 13v5h16v-5"/></svg>'+t('视频','MP4')
  ui('sub',t('字幕','VTT'))
  points=info.chapters
- const nav=el('chapters');nav.setAttribute('aria-label',t('跳到章节','Chapters'));nav.replaceChildren()
+ const nav=el('chapters');nav.classList.toggle('study',cut===data.study);nav.setAttribute('aria-label',t('跳到章节','Chapters'));nav.replaceChildren()
  rows=points.map(([a,b,c])=>{const btn=document.createElement('button');btn.className='cue'
    const tm=document.createElement('time');tm.textContent=stamp(a)
    btn.append(tm,t(b,c))
@@ -266,7 +292,7 @@ video.addEventListener('loadedmetadata',()=>{
     }
     activeTrack.mode='hidden'
     Array.from(activeTrack.cues||[]).forEach(q=>activeTrack.removeCue(q))
-    const cues=cn?data.quizZh:data.captions[String(cut)]
+    const cues=data.captions[String(cut)]
     for(const [start,end,text] of cues)activeTrack.addCue(new VTTCue(start,end,text))
     activeTrack.oncuechange=renderCaption
  }
@@ -282,18 +308,11 @@ video.addEventListener('ended',()=>{
 video.addEventListener('play',()=>{video.controls=true;splash.hidden=true;syncCaptions()})
 splash.onclick=()=>play(video.ended?0:undefined)
 el('language').onclick=()=>{
- const at=Number(new URL(location.href).searchParams.get('t'))
+ const at=video.ended?0:Math.floor(nextTime||video.currentTime||0)
  cn=!cn;language();loadFilm(true);updateUrl(at)
 }
 choices.forEach((btn,i)=>{btn.onclick=()=>{answer=i;showAnswer()}})
 el('reset').onclick=()=>{answer=null;showAnswer();choices[0].focus()}
-el('seeQuiz').onclick=()=>{
- if(cut!==25){cut=25;loadFilm()}
- updateUrl(0,true)
- play(0)
- el('screen').scrollIntoView({block:'center'})
- video.focus({preventScroll:true})
-}
 el('copy').onclick=async()=>{
  const value=el('bib').innerText
  let ok=false
@@ -309,6 +328,14 @@ el('copy').onclick=async()=>{
 }
 data.models.forEach((m,i)=>{menu.add(new Option(m.model,String(i)));if(m.model==='GPT-5.4')menu.value=String(i)})
 menu.onchange=model
-const startAt=Number(u.searchParams.get('t'))
-if(startAt>0 && startAt<cut)nextTime=startAt
+nextTime=startAt
 language();loadFilm(nextTime>0)
+if(u.searchParams.has('cut')&&rawEdition!==cut){
+ updateUrl(startAt)
+ if(section){
+   const dest=new URL(location.href)
+   dest.hash=section
+   try{history.replaceState(null,'',dest)}catch(e){}
+   requestAnimationFrame(()=>el(section)?.scrollIntoView({block:'start',behavior:'instant'}))
+ }
+}

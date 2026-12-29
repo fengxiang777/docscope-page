@@ -1,0 +1,127 @@
+WEBVTT
+
+00:00:00.140 --> 00:00:04.160
+The average document in this
+study runs just over 50 pages.
+
+00:00:04.540 --> 00:00:08.780
+For over half the questions,
+you need evidence from several pages.
+
+00:00:09.090 --> 00:00:13.190
+And for 78, the answer isn’t
+in the document at all.
+
+00:00:15.100 --> 00:00:19.150
+Imagine buying tickets
+for one adult and one child.
+
+00:00:19.490 --> 00:00:23.130
+The two prices are on the same page.
+
+00:00:23.410 --> 00:00:27.420
+Cite just that page,
+and you get a perfect page score.
+
+00:00:27.710 --> 00:00:31.800
+Now suppose you draw a box
+around the adult price alone.
+
+00:00:32.150 --> 00:00:36.690
+The box is accurate,
+but it misses the other price.
+
+00:00:37.120 --> 00:00:40.610
+And if you only mention the adult price,
+
+00:00:40.760 --> 00:00:43.130
+you’ve covered half the facts.
+
+00:00:44.540 --> 00:00:46.360
+Which model would you pick?
+
+00:00:47.450 --> 00:00:50.760
+For the most correct
+answers, this one wins.
+
+00:00:51.080 --> 00:00:54.320
+It gets nearly four out of five right.
+
+00:00:54.710 --> 00:00:58.140
+It also leads at finding the right pages.
+
+00:00:58.400 --> 00:01:02.280
+Ask it to mark the exact spot,
+and the lead changes hands.
+
+00:01:02.610 --> 00:01:04.980
+And a third model finds the largest share
+
+00:01:05.020 --> 00:01:07.670
+of the facts you need.
+
+00:01:08.150 --> 00:01:11.120
+Now change the question.
+
+00:01:11.220 --> 00:01:16.130
+On numerical questions, look at
+the gap between these two models.
+
+00:01:16.380 --> 00:01:21.170
+But what if the document
+doesn’t contain the answer?
+
+00:01:27.120 --> 00:01:30.640
+Does it matter where the clues are?
+
+00:01:30.890 --> 00:01:35.210
+We accounted for differences
+in document length.
+
+00:01:35.420 --> 00:01:39.950
+Accuracy stayed fairly steady
+for the first few pages of evidence.
+
+00:01:40.210 --> 00:01:42.520
+But when the evidence spanned many pages,
+
+00:01:42.550 --> 00:01:44.470
+or was spread far apart,
+
+00:01:44.500 --> 00:01:46.860
+accuracy tended to drop.
+
+00:01:47.450 --> 00:01:50.170
+We tried three levels
+of help on four models.
+
+00:01:51.010 --> 00:01:54.170
+First, show only the pages with evidence.
+
+00:01:55.160 --> 00:01:57.770
+Then, mark the exact regions.
+
+00:01:59.020 --> 00:02:01.850
+Finally, provide the facts in words.
+
+00:02:02.710 --> 00:02:05.370
+Every model gained
+the most in that last step.
+
+00:02:06.010 --> 00:02:08.190
+The largest gain was 32 points.
+
+00:02:09.080 --> 00:02:11.980
+What if all the evidence is there,
+
+00:02:12.050 --> 00:02:14.440
+but the answer is wrong?
+
+00:02:15.020 --> 00:02:17.960
+We reviewed 100 cases like that.
+
+00:02:18.860 --> 00:02:22.010
+In 56, the mistake came in reasoning
+
+00:02:22.050 --> 00:02:25.240
+or in putting the pieces together.
