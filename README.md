@@ -8,7 +8,7 @@ NeurIPS 2026 · Evaluations and Datasets
 
 Xiang Feng, Jiawei Zhou, Zhangfeng Huang, Kewei Wang, Shanshan Ye, Jinxin Hu, Zulong Chen, Yong Luo, Jing Zhang
 
-[NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139349) · [BibTeX](DocScope.bib) · [Code and evaluation](https://github.com/MiliLab/DocScope) · [Dataset](https://huggingface.co/datasets/MiliLab/DocScope)
+[NeurIPS 2026](https://neurips.cc/virtual/2026/poster/139349) · [OpenReview](https://openreview.net/forum?id=V55GtaUSsR) · [BibTeX](DocScope.bib) · [Code and evaluation](https://github.com/MiliLab/DocScope) · [Dataset](https://huggingface.co/datasets/MiliLab/DocScope)
 
 Choose an edition below. Each one has a separate Mandarin narration and localised graphics.
 
@@ -29,11 +29,10 @@ To preview locally, run `python3 -m http.server 8000` in the repository root and
 
 ```bibtex
 @inproceedings{feng2026docscope,
-  title = {{DocScope}: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding},
-  author = {Xiang Feng and Jiawei Zhou and Zhangfeng Huang and Kewei Wang and Shanshan Ye and Jinxin Hu and Zulong Chen and Yong Luo and Jing Zhang},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year = {2026},
-  note = {NeurIPS 2026, Track on Evaluations and Datasets},
-  url = {https://neurips.cc/virtual/2026/poster/139349}
+  title={DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding},
+  author={Xiang Feng and Jiawei Zhou and Zhangfeng Huang and Kewei Wang and Shanshan Ye and Jinxin Hu and Zulong Chen and Yong Luo and Jing Zhang},
+  booktitle={The Fortieth Annual Conference on Neural Information Processing Systems Evaluations and Datasets Track},
+  year={2026},
+  url={https://openreview.net/forum?id=V55GtaUSsR}
 }
 ```
