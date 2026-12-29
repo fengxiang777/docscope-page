@@ -17,12 +17,12 @@
 <meta property="og:image:alt" content="A star atlas and three planets illustrate how DocScope traces a claim back to its sources.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DocScope · AI got it right. Can you verify it?">
-<meta name="twitter:description" content="A short film, an interactive example and results for 18 AI models.">
+<meta name="twitter:description" content="Four films, two interactive examples and results for 18 AI models.">
 <meta name="twitter:image" content="https://fengxiang777.github.io/docscope-page/media/social.jpg">
 <meta name="twitter:image:alt" content="A star atlas and three planets on the cover of DocScope.">
-<link rel="stylesheet" href="style.css?v=9abf6b73d1">
+<link rel="stylesheet" href="style.css?v=897c706877">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "name": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "url": "https://fengxiang777.github.io/docscope-page/", "sameAs": "https://arxiv.org/abs/2605.08888", "author": [{"@type": "Person", "name": "Xiang Feng"}, {"@type": "Person", "name": "Jiawei Zhou"}, {"@type": "Person", "name": "Zhangfeng Huang"}, {"@type": "Person", "name": "Kewei Wang"}, {"@type": "Person", "name": "Shanshan Ye"}, {"@type": "Person", "name": "Jinxin Hu"}, {"@type": "Person", "name": "Zulong Chen"}, {"@type": "Person", "name": "Yong Luo"}, {"@type": "Person", "name": "Jing Zhang"}], "datePublished": "2026", "image": "https://fengxiang777.github.io/docscope-page/media/social.jpg", "inLanguage": "en", "isAccessibleForFree": true}</script>
-<script src="project.js?v=5273e0fff5" defer></script>
+<script src="project.js?v=6cfe0c2b41" defer></script>
 <meta name="citation_title" content="DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding">
 <meta name="citation_author" content="Xiang Feng">
 <meta name="citation_author" content="Jiawei Zhou">
@@ -47,7 +47,8 @@
 <div class="screen" id="screen">
 <video id="movie" playsinline preload="none" controls poster="media/DocScope-76s-EN.jpg" src="media/DocScope-76s-EN.mp4"></video>
 <button class="splash" id="splash" hidden><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2Q3 1 4 1.4L14 7.4Q15 8 14 8.6L4 14.6Q3 15 3 14Z" fill="currentColor"/></svg><span id="action">Play</span></span></button></div>
-<div class="filmnav"><div class="buttons" id="versions"></div><div class="share"><a id="download" download>MP4</a><a id="sub" download>VTT</a></div></div>
+<div id="captionBar" aria-live="off" hidden><span></span></div>
+<div class="filmnav"><div class="buttons" id="versions"></div><div class="share"><button type="button" aria-label="English captions" aria-pressed="true" id="cc" hidden>CC</button><a id="download" download>MP4</a><a id="sub" download>VTT</a></div></div>
 <nav id="chapters" class="seeklist" aria-label="Chapters"></nav>
 </div>
 <article>
@@ -96,6 +97,31 @@
 <p class="note" id="note"></p></div>
 </div>
 <details class="shell scoretable"><summary id="showTable">All 18 models</summary><div class="tblwrap"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div><p id="denominators" class="note"></p></details>
+</section>
+<section id="experiment" class="fact guided">
+<div class="shell factgrid">
+<div>
+<div class="eyebrow" id="expTag">Figures 6 &amp; 23</div>
+<h2 id="expTitle">How much help does it take?</h2>
+<p id="expText"></p>
+<div class="stages" id="conditions" role="group">
+<button data-stage="1" aria-pressed="false">Pages</button>
+<button data-stage="2" aria-pressed="true">+ Regions</button>
+<button data-stage="3" aria-pressed="false">+ Facts</button>
+</div>
+<div id="trial" aria-live="polite" aria-atomic="true">
+<div id="trialLead">GPT-5.4 <span aria-hidden="true">→</span> <strong id="trialValue"></strong></div>
+<div id="trialExplanation"></div>
+</div>
+</div>
+<div class="gains">
+<div id="gainTitle"></div>
+<div id="comparison"></div>
+<div id="gainList" aria-live="polite" aria-atomic="true"></div>
+<p class="note" id="gainLegend"></p>
+<button id="watchStudy"></button>
+</div>
+</div>
 </section>
 <section class="shell reference" id="cite">
 <div class="midline"><div><div class="eyebrow">DocScope &nbsp; / &nbsp; arXiv 2605.08888</div><h2 id="citeTitle">Cite the paper</h2></div><button id="copy">Copy BibTeX</button></div>
