@@ -14,7 +14,7 @@ The financial example adapts Figure 23. The 2016 column on PDF p. 40 (printed p.
 
 ## Film and design
 
-- The films use programmatic animation and original editing. The voices are synthetic. Original music and sound design use OpenAI Sound.
+- The films use programmatic animation and original editing. The Mandarin narration was synthesized locally with the Serena preset in [Qwen3-TTS 1.7B CustomVoice](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice). English narration, original music and sound effects were created with OpenAI Sound.
 - The background sky uses a colour-graded version of [Deep Star Maps 2020](https://svs.gsfc.nasa.gov/4851) by NASA’s Scientific Visualization Studio, NASA Goddard, Ernie Wright (USRA). The planets and route are fictional. No endorsement is implied.
 - The car is a stylized render of the [Mid-Size SUV](https://tevy.dev/models/suv) by tevy, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). It illustrates the example and does not identify the vehicle in the manual.
 - [DM Sans](https://fonts.google.com/specimen/DM+Sans) and [Instrument Serif](https://fonts.google.com/specimen/Instrument+Serif) are included under the SIL Open Font License. See [DM Sans OFL](fonts/DMSans-OFL.txt) and [Instrument Serif OFL](fonts/InstrumentSerif-OFL.txt).
