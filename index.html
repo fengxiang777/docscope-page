@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DocScope — Can AI back up its answers? · NeurIPS 2026</title>
+<meta name="description" content="DocScope tests whether AI can trace an answer back to the pages, regions and facts that support it. Watch the films, try a real example and explore results for 18 models.">
+<link rel="canonical" href="https://fengxiang777.github.io/docscope-page/">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DocScope">
+<meta property="og:title" content="AI got it right. Can you verify it?">
+<meta property="og:description" content="An open-book test for AI. Watch DocScope and try a real question from the benchmark. NeurIPS 2026.">
+<meta property="og:url" content="https://fengxiang777.github.io/docscope-page/">
+<meta property="og:image" content="https://fengxiang777.github.io/docscope-page/media/social.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A star atlas and three planets illustrate how DocScope traces a claim back to its sources.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DocScope · AI got it right. Can you verify it?">
+<meta name="twitter:description" content="A short film, an interactive example and results for 18 AI models.">
+<meta name="twitter:image" content="https://fengxiang777.github.io/docscope-page/media/social.jpg">
+<meta name="twitter:image:alt" content="A star atlas and three planets on the cover of DocScope.">
+<link rel="stylesheet" href="style.css?v=9abf6b73d1">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "name": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "url": "https://fengxiang777.github.io/docscope-page/", "sameAs": "https://arxiv.org/abs/2605.08888", "author": [{"@type": "Person", "name": "Xiang Feng"}, {"@type": "Person", "name": "Jiawei Zhou"}, {"@type": "Person", "name": "Zhangfeng Huang"}, {"@type": "Person", "name": "Kewei Wang"}, {"@type": "Person", "name": "Shanshan Ye"}, {"@type": "Person", "name": "Jinxin Hu"}, {"@type": "Person", "name": "Zulong Chen"}, {"@type": "Person", "name": "Yong Luo"}, {"@type": "Person", "name": "Jing Zhang"}], "datePublished": "2026", "image": "https://fengxiang777.github.io/docscope-page/media/social.jpg", "inLanguage": "en", "isAccessibleForFree": true}</script>
+<script src="project.js?v=5273e0fff5" defer></script>
+<meta name="citation_title" content="DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding">
+<meta name="citation_author" content="Xiang Feng">
+<meta name="citation_author" content="Jiawei Zhou">
+<meta name="citation_author" content="Zhangfeng Huang">
+<meta name="citation_author" content="Kewei Wang">
+<meta name="citation_author" content="Shanshan Ye">
+<meta name="citation_author" content="Jinxin Hu">
+<meta name="citation_author" content="Zulong Chen">
+<meta name="citation_author" content="Yong Luo">
+<meta name="citation_author" content="Jing Zhang">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_arxiv_id" content="2605.08888">
+</head>
+<body>
+<header class="shell">
+<a class="logo" href="#film"><img src="media/icon.svg" width="40" height="40" alt="">DocScope</a>
+<div class="topright"><a id="tryLink" href="#example">Try a question</a><a id="resultLink" href="#results">Results</a><a id="citeLink" href="#cite">Cite</a><button id="language" type="button">中文</button></div>
+</header>
+<main>
+<section id="film" class="shell display">
+<div class="watch">
+<div class="screen" id="screen">
+<video id="movie" playsinline preload="none" controls poster="media/DocScope-76s-EN.jpg" src="media/DocScope-76s-EN.mp4"></video>
+<button class="splash" id="splash" hidden><span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2Q3 1 4 1.4L14 7.4Q15 8 14 8.6L4 14.6Q3 15 3 14Z" fill="currentColor"/></svg><span id="action">Play</span></span></button></div>
+<div class="filmnav"><div class="buttons" id="versions"></div><div class="share"><a id="download" download>MP4</a><a id="sub" download>VTT</a></div></div>
+<nav id="chapters" class="seeklist" aria-label="Chapters"></nav>
+</div>
+<article>
+<div class="eyebrow" id="venue">NeurIPS 2026 &nbsp; / &nbsp; Evaluations &amp; Datasets</div>
+<h1>DocScope</h1>
+<div class="subtitle" id="title">Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding</div>
+<p id="byline"><span><a href="https://fengxiang777.github.io/">Xiang Feng</a><sup>1</sup></span> · <span>Jiawei Zhou<sup>1</sup></span> · <span>Zhangfeng Huang<sup>2</sup></span> · <span>Kewei Wang<sup>3</sup></span> · <span>Shanshan Ye<sup>4</sup></span> · <span>Jinxin Hu<sup>2</sup></span> · <span>Zulong Chen<sup>2</sup></span> · <span>Yong Luo<sup>1</sup></span> · <span>Jing Zhang<sup>1</sup></span></p>
+<div id="affiliation"><sup>1</sup> Wuhan University &nbsp; <sup>2</sup> Alibaba Group<br><sup>3</sup> Independent Researcher &nbsp; <sup>4</sup> MBZUAI</div>
+<div class="links actionlinks"><a id="paper" href="https://arxiv.org/abs/2605.08888" target="_blank" rel="noopener">Paper ↗</a><a id="code" href="https://github.com/MiliLab/DocScope" target="_blank" rel="noopener">Code ↗</a><a id="dataset" href="https://huggingface.co/datasets/MiliLab/DocScope" target="_blank" rel="noopener">Dataset ↗</a></div>
+</article>
+</section>
+<section class="fact demo" id="example">
+<div class="shell factgrid">
+<div>
+<div class="eyebrow" id="tryLabel">Try it · Figure 24</div>
+<h2 id="question">What sits on either side of part 9?</h2>
+<p id="task">Find the roller in the exploded diagram, then use the parts list to name its two neighbours.</p>
+<div class="options">
+<button type="button" data-choice="0">8 + 10</button>
+<button type="button" data-choice="1">13 + 13</button>
+<button type="button" data-choice="2">12 + 11</button>
+</div>
+<div class="answer" id="answer" aria-live="polite"></div>
+<button id="reset" hidden>Reset</button>
+</div>
+<div class="sheets">
+<div class="docpage"><div class="figlabel" id="drawingLabel">p. 39 · Exploded diagram</div>
+<div class="marked"><img src="media/bearing.png" id="drawing" width="394" height="337" alt="The roller assembly in an exploded view, with numbered parts.">
+<svg viewBox="0 0 394 337" aria-hidden="true"><ellipse cx="264" cy="163" rx="42" ry="31" transform="rotate(49 264 163)" fill="#f9bd4422" stroke="#cf8320" stroke-width="3.3"/><g class="rightmark" stroke="#007767" stroke-width="3" fill="#43cfb32b"><circle cx="221" cy="196" r="19"/><circle cx="297" cy="135" r="19"/><rect x="260" y="222" width="36" height="27" rx="5"/><rect x="322" y="188" width="36" height="27" rx="5"/></g></svg></div></div>
+<div class="docpage"><div class="figlabel" id="partsLabel">p. 40 · Parts list</div>
+<div class="marked"><img src="media/parts.png" id="parts" width="808" height="249" alt="A parts list linking numbers and part names.">
+<svg viewBox="0 0 808 249" aria-hidden="true"><rect x="4" y="52" width="745" height="38" fill="#f9bd4422" stroke="#cf8320" stroke-width="3"/><rect class="rightmark" x="4" y="206" width="745" height="37" fill="#43cfb32b" stroke="#007767" stroke-width="3"/></svg></div></div>
+</div>
+</div>
+</section>
+<section class="fact" id="results">
+<div class="shell factgrid">
+<div><div class="eyebrow" id="table">Table 3 · 18 general models</div>
+<h2 id="heading">How many correct answers had complete evidence?</h2>
+<p id="explain"></p>
+</div>
+<div class="model">
+<div class="modelTitle"><label for="models" id="compare">Choose a model</label><select id="models"></select></div>
+<div class="mbar"><div class="caption"><span id="accName">Answer accuracy</span><strong id="acc">63.1%</strong></div><div class="rail"><div class="fill" id="aBar"></div></div></div>
+<div class="mbar"><div class="caption"><span id="compName">Complete evidence given a correct answer</span><strong id="comp">38.3%</strong></div><div class="rail"><div class="fill" id="cBar"></div></div></div>
+<p class="note" id="note"></p></div>
+</div>
+<details class="shell scoretable"><summary id="showTable">All 18 models</summary><div class="tblwrap"><table><thead><tr id="thead"></tr></thead><tbody id="tbody"></tbody></table></div><p id="denominators" class="note"></p></details>
+</section>
+<section class="shell reference" id="cite">
+<div class="midline"><div><div class="eyebrow">DocScope &nbsp; / &nbsp; arXiv 2605.08888</div><h2 id="citeTitle">Cite the paper</h2></div><button id="copy">Copy BibTeX</button></div>
+<pre id="bib">@article{feng2026docscopebenchmarkingverifiablereasoning,
+  title={DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding},
+  author={Xiang Feng and Jiawei Zhou and Zhangfeng Huang and Kewei Wang and Shanshan Ye and Jinxin Hu and Zulong Chen and Yong Luo and Jing Zhang},
+  journal={arXiv preprint arXiv:2605.08888},
+  year={2026}
+}</pre>
+</section>
+</main>
+<footer class="shell"><p id="credit"></p><p class="end"><a href="https://svs.gsfc.nasa.gov/4851" target="_blank" rel="noopener">NASA / Goddard · Ernie Wright (USRA)</a><br><a href="https://tevy.dev/models/suv" target="_blank" rel="noopener">SUV · tevy / CC0</a> &nbsp; · &nbsp; <a href="CREDITS.md" id="creditsLink">Credits</a></p></footer>
+</body>
+</html>
