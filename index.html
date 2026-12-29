@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>DocScope — Can AI back up its answers? · NeurIPS 2026</title>
-<meta name="description" content="DocScope tests whether AI can trace an answer back to the pages, regions and facts that support it. Watch the films, try a real example and explore results for 18 models.">
+<meta name="description" content="DocScope tests whether AI can trace an answer back to the pages, regions and facts that support it. Watch the films, try an adapted example and explore results for 18 models.">
 <link rel="canonical" href="https://fengxiang777.github.io/docscope-page/">
 <link rel="icon" href="media/icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="DocScope">
 <meta property="og:title" content="AI got it right. Can you verify it?">
-<meta property="og:description" content="An open-book test for AI. Watch DocScope and try a real question from the benchmark. NeurIPS 2026.">
+<meta property="og:description" content="An open-book test for AI. Watch DocScope and try a question adapted from the benchmark. NeurIPS 2026.">
 <meta property="og:url" content="https://fengxiang777.github.io/docscope-page/">
 <meta property="og:image" content="https://fengxiang777.github.io/docscope-page/media/social.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -20,9 +20,9 @@
 <meta name="twitter:description" content="Five films, two interactive examples and results for 18 AI models.">
 <meta name="twitter:image" content="https://fengxiang777.github.io/docscope-page/media/social.jpg">
 <meta name="twitter:image:alt" content="A star atlas and three planets on the cover of DocScope.">
-<link rel="stylesheet" href="style.css?v=ad2becc922">
+<link rel="stylesheet" href="style.css?v=4628ad233f">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "headline": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "name": "DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding", "url": "https://fengxiang777.github.io/docscope-page/", "sameAs": "https://neurips.cc/virtual/2026/poster/139349", "isPartOf": {"@type": "CreativeWork", "name": "Advances in Neural Information Processing Systems", "alternateName": "NeurIPS 2026, Track on Evaluations and Datasets"}, "author": [{"@type": "Person", "name": "Xiang Feng"}, {"@type": "Person", "name": "Jiawei Zhou"}, {"@type": "Person", "name": "Zhangfeng Huang"}, {"@type": "Person", "name": "Kewei Wang"}, {"@type": "Person", "name": "Shanshan Ye"}, {"@type": "Person", "name": "Jinxin Hu"}, {"@type": "Person", "name": "Zulong Chen"}, {"@type": "Person", "name": "Yong Luo"}, {"@type": "Person", "name": "Jing Zhang"}], "datePublished": "2026", "image": "https://fengxiang777.github.io/docscope-page/media/social.jpg", "inLanguage": "en", "isAccessibleForFree": true}</script>
-<script src="project.js?v=fdc9905d75" defer></script>
+<script src="project.js?v=497f277a4c" defer></script>
 <meta name="citation_title" content="DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding">
 <meta name="citation_author" content="Xiang Feng">
 <meta name="citation_author" content="Jiawei Zhou">
@@ -70,18 +70,18 @@
 <p id="task">Find the roller’s number in the parts list. Then locate it in the diagram. Which numbers label the parts on either side?</p>
 </div>
 <div class="sheets">
-<div class="docpage"><div class="figlabel" id="partsLabel">Parts list · p. 40</div>
+<div class="docpage"><div class="figlabel" id="partsLabel">Parts list · PDF p. 40</div>
 <div class="marked"><div class="list-columns"><img src="media/parts.png" id="parts" width="808" height="249" alt="Parts list. ROLLER is number 9."><img src="media/parts.png" width="808" height="249" alt="" aria-hidden="true"></div>
 <svg viewBox="0 0 306 249" aria-hidden="true"><rect x="4" y="52" width="298" height="38" fill="#f9bd4422" stroke="#cf8320" stroke-width="3"/><rect class="rightmark" x="4" y="206" width="298" height="37" fill="#43cfb32b" stroke="#007767" stroke-width="3"/></svg></div></div>
-<div class="docpage"><div class="figlabel" id="drawingLabel">Exploded diagram · p. 39</div>
+<div class="docpage"><div class="figlabel" id="drawingLabel">Diagram · PDF p. 39</div>
 <div class="marked"><img src="media/bearing.png" id="drawing" width="394" height="337" alt="The roller assembly in an exploded view, with numbered parts.">
 <svg viewBox="0 0 394 337" aria-hidden="true"><ellipse cx="264" cy="163" rx="42" ry="31" transform="rotate(49 264 163)" fill="#f9bd4422" stroke="#cf8320" stroke-width="3.3"/><g class="rightmark" stroke="#007767" stroke-width="3" fill="#43cfb32b"><circle cx="221" cy="196" r="19"/><circle cx="297" cy="135" r="19"/><rect x="260" y="222" width="36" height="27" rx="5"/><rect x="322" y="188" width="36" height="27" rx="5"/></g></svg></div></div>
 </div>
 <div class="quiz-reply">
 <div class="options">
-<button type="button" data-choice="0">8 + 10</button>
-<button type="button" data-choice="1">13 + 13</button>
-<button type="button" data-choice="2">12 + 11</button>
+<button type="button" data-choice="0">8 and 10</button>
+<button type="button" data-choice="1">13 and 13</button>
+<button type="button" data-choice="2">12 and 11</button>
 </div>
 <div class="answer" id="answer" aria-live="polite"></div>
 <button id="reset" hidden>Reset</button><button id="seeQuiz" hidden>Watch the 25s reveal ↗</button>
@@ -108,6 +108,13 @@
 <div class="eyebrow" id="expTag">Figures 6 &amp; 23</div>
 <h2 id="expTitle">How much help does it take?</h2>
 <p id="expText"></p>
+<div class="ledger">
+<div id="ledgerSource">2016 column · PDF p. 40 · Simplified, with the model’s pick shaded</div>
+<dl>
+<div id="regular"><dt id="regularName">Efficiency ratio</dt><dd>63.80%</dd></div>
+<div id="adjusted"><dt id="adjustedName">Adjusted ratio (non-GAAP)</dt><dd>63.92%</dd></div>
+</dl>
+</div>
 <div class="stages" id="conditions" role="group">
 <button data-stage="1" aria-pressed="false">Pages</button>
 <button data-stage="2" aria-pressed="true">+ Regions</button>

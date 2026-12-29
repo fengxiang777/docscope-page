@@ -215,3 +215,13 @@ footer{border-top:1px solid var(--border)}footer .end{max-width:none;min-width:2
 }
 
 @media(prefers-reduced-motion:reduce){.docpage,.docpage+.docpage{transition:none;transform:none}.rightmark{transition:none}}
+
+.ledger{margin-top:20px;max-width:540px;background:#fbfaf6;padding:13px 15px;color:#1d2c3d;border-radius:4px}
+#ledgerSource{font-size:13px;color:#425b70;margin:0 0 9px 11px;font-weight:570;line-height:1.45}
+.ledger dl{margin:0;border-top:1px solid #cfdbdb;font-size:clamp(15px,1.1vw,18px)}
+.ledger dl div{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 11px;line-height:1.38}
+.ledger dd{margin:0;font-variant-numeric:tabular-nums;font-weight:650}
+#regular.picked{box-shadow:inset 3px 0 #ac451f;background:#f9e3d7}
+#adjusted.picked{box-shadow:inset 3px 0 #006957;background:#c8eee3}
+@media(max-width:450px){.ledger{padding:11px 9px}#ledgerSource{font-size:12px;margin-left:7px}.ledger dl div{padding:8px 7px}.ledger dl{font-size:14px}}
+@media(max-width:374px){.options{gap:6px}.options button{font-size:13.5px;padding:9px 8px}.stages{gap:5px}.stages button{font-size:12.5px;padding:8px}}

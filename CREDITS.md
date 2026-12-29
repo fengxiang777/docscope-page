@@ -4,11 +4,13 @@
 
 The model comparison on this site follows Table 3 in the NeurIPS 2026 final manuscript of **DocScope** by Xiang Feng, Jiawei Zhou, Zhangfeng Huang, Kewei Wang, Shanshan Ye, Jinxin Hu, Zulong Chen, Yong Luo and Jing Zhang. See the [NeurIPS paper page](https://neurips.cc/virtual/2026/poster/139349), the [official benchmark](https://github.com/MiliLab/DocScope) and [dataset](https://huggingface.co/datasets/MiliLab/DocScope).
 
-The fictional journey adapts Figure 1. Removing a source is an illustration. The car question draws on Figure 8. The diagram and component list are excerpts reproduced in Figure 24. The interactive multiple-choice format is adapted for this page. The original task asks for the component name. Page numbers refer to the source PDF.
+The fictional journey adapts Figure 1. Removing a source is an illustration. The car question draws on Figure 8. WT-11 is the manual page and WT-T/WARN-01 is the wiring diagram. The three ground points at the bottom are M57, M61 and M79.
 
-The research film draws on Table 2 and Figures 6 and 7. The gains shown for each of the four models are differences in answer accuracy between successive evidence conditions, in percentage points. The manual error review covers a sample of 100 wrong answers with complete evidence.
+The interactive puzzle adapts Figure 24. Use the parts list (source PDF p. 40, printed p. 38) to find the roller’s item number. Use the exploded diagram (PDF p. 39, printed p. 37) to find its neighbours, then look up their name in the list. The original question supplies the roller’s number and asks for the neighbouring components’ names. The 25-second film also starts with the number. The webpage asks for a pair of numbers and explains the last lookup in the answer.
 
-The financial example adapts Figure 23. The two highlighted numbers refer to adjacent rows in a 2016 financial table. The typeset close-up simplifies the source for small screens. The second location in the annotation demonstration illustrates how an alternative source could be accepted. It is a hypothetical example.
+The research film draws on Tables 2 and 3 and Figures 6 and 7. The gains shown for each of the four models are differences in answer accuracy between successive evidence conditions, in percentage points. The manual error review covers a sample of 100 wrong answers with complete evidence.
+
+The financial example adapts Figure 23. The 2016 column on PDF p. 40 (printed p. 39) shows 63.80% for the efficiency ratio and 63.92% for the adjusted non-GAAP ratio directly below it. The typeset close-up simplifies the source for small screens. The second location in the annotation demonstration illustrates how an alternative source could be accepted. It is a hypothetical example.
 
 The roller animation is a schematic interpretation of the part labels in Figure 24. The colours and number of visible balls illustrate which part is repeated on both sides. They are not manufacturing specifications.
 
