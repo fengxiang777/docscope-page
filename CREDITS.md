@@ -2,7 +2,7 @@
 
 ## Research and examples
 
-The model comparison on this site follows Table 3 in the NeurIPS 2026 final manuscript of **DocScope** by Xiang Feng, Jiawei Zhou, Zhangfeng Huang, Kewei Wang, Shanshan Ye, Jinxin Hu, Zulong Chen, Yong Luo and Jing Zhang. The [arXiv preprint](https://arxiv.org/abs/2605.08888) may reflect an earlier version. See also the [official benchmark](https://github.com/MiliLab/DocScope) and [dataset](https://huggingface.co/datasets/MiliLab/DocScope).
+The model comparison on this site follows Table 3 in the NeurIPS 2026 final manuscript of **DocScope** by Xiang Feng, Jiawei Zhou, Zhangfeng Huang, Kewei Wang, Shanshan Ye, Jinxin Hu, Zulong Chen, Yong Luo and Jing Zhang. See the [NeurIPS paper page](https://neurips.cc/virtual/2026/poster/139349), the [official benchmark](https://github.com/MiliLab/DocScope) and [dataset](https://huggingface.co/datasets/MiliLab/DocScope).
 
 The fictional journey adapts Figure 1. Removing a source is an illustration. The car question draws on Figure 8. The diagram and component list are excerpts reproduced in Figure 24. The interactive multiple-choice format is adapted for this page. The original task asks for the component name. Page numbers refer to the source PDF.
 
