@@ -239,6 +239,8 @@ function loadFilm(resume=false){
  const info=data.cuts.find(v=>v.seconds===cut)
  const base='media/DocScope-'+cut+'s-'+t('CN','EN')
  const screen=el('screen')
+ screen.classList.toggle('study',cut===data.study)
+ splash.classList.toggle('preview',nextTime>0&&!previous)
  screen.style.setProperty('--poster','url("'+base+'.jpg")')
  video.poster=base+'.jpg'
  video.controls=false
@@ -305,7 +307,7 @@ video.addEventListener('ended',()=>{
  ui('action',t('重播','Replay'));splash.setAttribute('aria-label',t('重新播放影片','Replay film'))
  updateUrl()
 })
-video.addEventListener('play',()=>{video.controls=true;splash.hidden=true;syncCaptions()})
+video.addEventListener('play',()=>{splash.classList.remove('preview');video.controls=true;splash.hidden=true;syncCaptions()})
 splash.onclick=()=>play(video.ended?0:undefined)
 el('language').onclick=()=>{
  const at=video.ended?0:Math.floor(nextTime||video.currentTime||0)
